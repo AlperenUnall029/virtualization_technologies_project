@@ -15,4 +15,12 @@ This section demonstrates the installation and configuration of an Ubuntu virtua
 - Tested the Ubuntu environment.
 
 ## Screenshots
-Screenshots of the installation and configuration process will be added here.
+
+### Ubuntu Desktop
+![Ubuntu Desktop](ubuntu-desktop.webp)
+
+### Ubuntu Login
+![Ubuntu Login](ubuntu-login.webp)
+
+### Hyper-V Manager
+![Hyper-V Manager](hyper-v-manager.webp)
