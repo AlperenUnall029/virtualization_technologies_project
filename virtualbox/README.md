@@ -26,12 +26,12 @@ This section demonstrates the installation and configuration of a Debian virtual
 
 ### Debian Desktop
 
-![Debian Desktop](debian-desktop.png)
+![Debian Desktop](../debian-desktop.png)
 
 ### Debian Login
 
-![Debian Login](debian-login.png)
+![Debian Login](../debian-login.png)
 
 ### VirtualBox Manager
 
-![VirtualBox Manager](virtualbox-manager.png)
+![VirtualBox Manager](../virtualbox-manager.png)
