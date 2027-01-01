@@ -17,10 +17,10 @@ This section demonstrates the installation and configuration of an Ubuntu virtua
 ## Screenshots
 
 ### Ubuntu Desktop
-![Ubuntu Desktop](./Hyper-V%20%2B%20Ubuntu%20%28Desktop%29.jpg)
+![Ubuntu Desktop](../ubuntu-desktop.jpg)
 
 ### Ubuntu Login
-![Ubuntu Login](./Hyper-V%20%2B%20Ubuntu%20%28Login%29.png)
+![Ubuntu Login](../ubuntu-login.png)
 
 ### Hyper-V Manager
-![Hyper-V Manager](./Hyper-V%20%2B%20Ubuntu%20%28Main%20Page%29.png)
+![Hyper-V Manager](../hyperv-manager.png)
