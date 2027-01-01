@@ -2,19 +2,36 @@
 
 ## Overview
 
-This section demonstrates the installation and configuration of a Debian 13 virtual machine using Oracle VM VirtualBox.
+This section demonstrates the installation and configuration of a Debian virtual machine using Oracle VirtualBox.
 
 ## Environment
 
-- Hypervisor: Oracle VM VirtualBox
-- Guest Operating System: Debian 13
-- Virtual Machine Name: Debian-VirtualBox
+- Hypervisor: Oracle VirtualBox
+- Guest Operating System: Debian 13.6.0 (64-bit)
+- Virtual Machine Name: Debian-13.6.0
+- Memory: 4096 MB
+- Processors: 2
+- Virtual Disk: 40 GB
+- Network: NAT
 
 ## Implementation
 
-- Created a virtual machine using VirtualBox.
-- Installed Debian 13.
-- Configured the virtual machine.
-- Tested the Debian environment.
+- Created a virtual machine using Oracle VirtualBox.
+- Installed Debian 13.6.0.
+- Configured the virtual machine settings.
+- Started and tested the Debian environment.
+- Verified that the Debian desktop environment was working correctly.
 
 ## Screenshots
+
+### Debian Desktop
+
+![Debian Desktop](debian-desktop.webp)
+
+### Debian Login
+
+![Debian Login](debian-login.webp)
+
+### VirtualBox Manager
+
+![VirtualBox Manager](virtualbox-manager.webp)
