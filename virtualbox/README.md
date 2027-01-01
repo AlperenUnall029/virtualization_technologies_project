@@ -1,14 +1,14 @@
-# VirtualBox - Debian 13
+# VirtualBox Virtualization Project
 
 ## Overview
 
-This section demonstrates the installation and configuration of Debian 13 using Oracle VM VirtualBox.
+This section demonstrates the installation and configuration of a Debian 13 virtual machine using Oracle VM VirtualBox.
 
-## Technologies Used
+## Environment
 
-- Oracle VM VirtualBox
-- Debian 13
-- Linux
+- Hypervisor: Oracle VM VirtualBox
+- Guest Operating System: Debian 13
+- Virtual Machine Name: Debian-VirtualBox
 
 ## Implementation
 
@@ -18,5 +18,3 @@ This section demonstrates the installation and configuration of Debian 13 using 
 - Tested the Debian environment.
 
 ## Screenshots
-
-Screenshots will be added soon.
