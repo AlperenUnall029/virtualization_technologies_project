@@ -34,13 +34,11 @@ This confirmed that the Nginx web server was running and accessible through the 
 
 ## Screenshots
 
-## Screenshots
-
 ### Docker Desktop
-![Docker Desktop](../docker-containers.webp)
+![Docker Desktop](../screenshots/docker/docker-containers.webp)
 
 ### Nginx Web Server
-![Nginx Web Server](../docker-nginex.png)
+![Nginx Web Server](../screenshots/docker/docker-nginex.png)
 
 ### Terminal Verification
-![Docker Terminal](../docker-terminal.png)
+![Docker Terminal](../screenshots/docker/docker-terminal.png)
