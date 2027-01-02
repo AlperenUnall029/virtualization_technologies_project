@@ -1,14 +1,17 @@
 # Hyper-V Virtualization Project
 
 ## Overview
+
 This section demonstrates the installation and configuration of an Ubuntu virtual machine using Microsoft Hyper-V.
 
 ## Environment
+
 - Hypervisor: Microsoft Hyper-V
 - Guest Operating System: Ubuntu Desktop
 - Virtual Machine Name: Ubuntu-HyperV
 
 ## Implementation
+
 - Created a virtual machine using Hyper-V.
 - Installed Ubuntu Desktop.
 - Configured the virtual machine.
@@ -17,10 +20,13 @@ This section demonstrates the installation and configuration of an Ubuntu virtua
 ## Screenshots
 
 ### Ubuntu Desktop
-![Ubuntu Desktop](../ubuntu-desktop.jpg)
+![Ubuntu Desktop](../screenshots/hyper-v/ubuntu-desktop.jpg)
 
 ### Ubuntu Login
-![Ubuntu Login](../ubuntu-login.png)
+![Ubuntu Login](../screenshots/hyper-v/ubuntu-login.png)
 
 ### Hyper-V Manager
-![Hyper-V Manager](../hyperv-manager.png)
+![Hyper-V Manager](../screenshots/hyper-v/hyperv-manager.png)
+
+### Nginx Web Server
+![Nginx Web Server](../screenshots/hyper-v/ubuntu-nginx.webp)
