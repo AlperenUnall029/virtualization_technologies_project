@@ -29,4 +29,4 @@ This section demonstrates the installation and configuration of an Ubuntu virtua
 ![Hyper-V Manager](../screenshots/hyper-v/hyperv-manager.png)
 
 ### Nginx Web Server
-![Nginx Web Server](../screenshots/hyper-v/ubuntu-nginx.webp)
+![Nginx Web Server](../screenshots/hyper-v/ubuntu-nginx.png)
